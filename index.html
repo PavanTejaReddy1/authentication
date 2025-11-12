@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Authentication</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <div class="loginSection">
+        <h2>Log In</h2>
+        <form id="loginForm">
+            <label for="email">Email:</label>
+            <input type="email" id="email">
+            
+            <label for="password">Password:</label>
+            <input type="password" id="password">
+            
+            <input type="submit" value="Log In">
+        </form>
+        <div class="checkUser">
+            <p>New User?</p>
+            <button id="newUser">Sign Up</button>
+        </div>
+    </div>
+    
+    <div class="signupSection hide">
+        <h2>Sign Up</h2>
+        <form id="signupForm">
+            <label for="name">Name:</label>
+            <input type="text" id="name">
+
+            <label for="email">Email:</label>
+            <input type="email" id="email">
+
+            <label for="password">Password:</label>
+            <input type="password" id="password">
+
+            <input type="submit" value="Sign Up">
+        </form>
+        <div class="checkUser">
+            <p>alredy user</p>
+            <button id="alreadyUser">Log in</button>
+        </div>
+    </div>
+    <script src="./script.js"></script>
+</body>
+</html>

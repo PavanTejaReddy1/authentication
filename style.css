@@ -1,0 +1,56 @@
+body {
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: x-large;
+    flex-direction: column;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    margin: 0px;
+}
+
+input {
+    font-size: large;
+}
+
+.hide {
+    display: none;
+}
+
+.checkUser {
+    display: flex;
+    padding: 0;
+    margin-top: -10px;
+}
+
+.checkUser button {
+    border: none;
+    background-color: transparent;
+    color: blue;
+    text-decoration: underline;
+    font-size: medium;
+    cursor: pointer;
+}
+
+.checkUser button:hover {
+    color: darkblue;
+}
+
+.checkUser p {
+    font-size: medium;
+    font-weight: 300;
+}
+
+#logout {
+    cursor: pointer;
+    font-size: large;
+    width: 100x;
+}
